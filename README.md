@@ -8,6 +8,12 @@ I'm a U.S. Navy veteran and former small-business owner with a master's degree i
 
 ## Featured projects
 
+### [Family Home App](https://github.com/RobertPeterson79/family-home-app)
+
+A smart home app my family uses at home and away. It gives each person only the controls they need, and the server checks every command before it reaches a device. I designed it, set up the system behind it, and built it with help from Claude, an AI assistant.
+
+`Home Assistant` `Python` `JavaScript` `Three.js` `Proxmox` `Tailscale`
+
 ### [Proxmox Home Lab: Storage Failure and Rebuild](https://github.com/RobertPeterson79/proxmox-home-lab)
 
 When my home server's main container failed, I traced the cause to a full, overcommitted storage pool. I then rebuilt the server with separate containers and separate media storage. The write-up covers the evidence, the new design, and what I learned.
