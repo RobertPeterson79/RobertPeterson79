@@ -6,7 +6,13 @@ I support business clients at a managed service provider, working with user acco
 
 I'm a U.S. Navy veteran and former small-business owner with a master's degree in Information Systems.
 
-## Featured project
+## Featured projects
+
+### [Proxmox Home Lab: Storage Failure and Rebuild](https://github.com/RobertPeterson79/proxmox-home-lab)
+
+When my home server's main container failed, I traced the cause to a full, overcommitted storage pool. I then rebuilt the server with separate containers and separate media storage. The write-up covers the evidence, the new design, and what I learned.
+
+`Proxmox` `Linux` `LVM` `LXC` `Docker`
 
 ### [Vulnerability Management Lab](https://github.com/RobertPeterson79/Vulnerability-Management-Program)
 
