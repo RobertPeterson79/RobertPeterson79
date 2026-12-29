@@ -28,6 +28,7 @@ I scanned a vulnerable Windows Server with Tenable, applied fixes in stages, and
 
 ## Currently working on
 
+- **[Smart cat feeder and water dispenser](https://github.com/RobertPeterson79/smart-cat-feeder):** a 3D-printed, ESP32-based build designed to measure food by weight and report to Home Assistant. The test prints fit, and electronics testing is next.
 - **Home lab:** two Proxmox machines running Linux containers, virtual machines, and Docker services, including Pi-hole for DNS, Tailscale for remote access, and Home Assistant for smart-home devices
 - **AI agent platform:** an AI-assisted project using Docker, PostgreSQL, Python, and local AI models, with human approval required for important actions
 - **PowerShell:** building my scripting and automation skills
