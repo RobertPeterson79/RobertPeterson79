@@ -1,32 +1,52 @@
-# <a href="https://www.linkedin.com/in/robert-peterson-90364734b/">Robert Peterson</a>'s IT and Cybersecurity Project Portfolio 🔐
+# Robert Peterson
 
-I'm passionate about cybersecurity and love tackling complex challenges through hands-on projects. From vulnerability management to threat detection, these projects allow me to dive deep into the ever-evolving landscape of cybersecurity. Please feel free to check them out and see the work I’ve put into enhancing security operations and processes!
+**IT support professional focused on systems, infrastructure, and security**
 
+I support business clients at a managed service provider, working with user accounts, Microsoft 365, and email. I also install, configure, monitor, and troubleshoot firewalls, switches, Wi-Fi, and battery backup systems, and I support VMware ESXi and Hyper-V environments. Outside work, I build and repair my own lab systems to deepen my infrastructure skills.
 
-## ⚠️ Vulnerability Management Projects
+I'm a U.S. Navy veteran and former small-business owner with a master's degree in Information Systems.
 
-- **[Vulnerability Management Program Implementation](https://github.com/RobertPeterson79/Vulnerability-Management-Program)**
-- **[Programmatic Vulnerability Remediations (PowerShell and BASH)](https://github.com/joshcybertest/programmatic-vulnerability-remediations)**
+## Featured project
 
-## 🚨 Threat Hunting and Security Operations
+### [Vulnerability Management Lab](https://github.com/RobertPeterson79/Vulnerability-Management-Program)
 
-- **[Threat Hunting Scenario (Tor Browser Usage)](https://github.com/joshmadakor0/threat-hunting-scenario-tor)**
+I scanned a vulnerable Windows Server with Tenable, applied fixes in stages, and rescanned after each round. Findings dropped from **33 to 6 (82%)**, and all four critical findings were cleared. This was a guided lab, with course materials credited in the project.
 
-<hr/>
+`Tenable` `Azure` `Windows Server` `PowerShell`
 
-## 🤳 Connect With Me
+## Currently working on
 
-[<img align="left" alt="___________ | YouTube" width="22px" src="https://cdn.jsdelivr.net/npm/simple-icons@v3/icons/youtube.svg" />][youtube]
-[<img align="left" alt="___________ | Twitter" width="22px" src="https://cdn.jsdelivr.net/npm/simple-icons@v3/icons/twitter.svg" />][twitter]
-[<img align="left" alt="___________ | LinkedIn" width="22px" src="https://cdn.jsdelivr.net/npm/simple-icons@v3/icons/linkedin.svg" />][linkedin]
-[<img align="left" alt="___________ | Instagram" width="22px" src="https://cdn.jsdelivr.net/npm/simple-icons@v3/icons/instagram.svg" />][instagram]
+- **Home lab:** two Proxmox machines running Linux containers, virtual machines, and Docker services, including Pi-hole for DNS, Tailscale for remote access, and Home Assistant for smart-home devices
+- **AI agent platform:** an AI-assisted project using Docker, PostgreSQL, Python, and local AI models, with human approval required for important actions
+- **PowerShell:** building my scripting and automation skills
 
-[twitter]: https://twitter.com/___________
-[youtube]: https://www.youtube.com/c/___________
-[instagram]: https://www.instagram.com/___________
-[linkedin]: https://linkedin.com/in/___________
+## Skills
 
-<!--
-<img width="35" alt="image" src="https://github.com/user-attachments/assets/2f41c7cd-5ea8-4475-b451-a37161b6c3fb"> 
-<img width="35" alt="image" src="https://github.com/user-attachments/assets/77649969-9910-4994-8b96-74a116cfb2a8">
--->
+| Area | Experience |
+|---|---|
+| **Support and identity** | Active Directory, Microsoft 365, Exchange Online, account and email troubleshooting |
+| **Firewalls** | SonicWall, Fortinet, Cisco Meraki |
+| **Switching and Wi-Fi** | Cisco, Aruba, UniFi |
+| **Networking** | Network and VPN troubleshooting, DNS, VLANs |
+| **Virtualization** | VMware ESXi, Hyper-V, Proxmox, Azure virtual machines |
+| **Systems and hardware** | Windows, Linux, Docker, APC UPS battery backups |
+| **Security** | Vulnerability scanning, remediation, and verification with Tenable |
+
+## Certifications
+
+- **Networking:** Cisco CCNA
+- **Microsoft:** SC-300 Identity and Access Administrator, AZ-900, MS-900, SC-900
+- **Security:** CompTIA CySA+, CompTIA Security+, Blue Team Level 1 (BTL1), ISC2 Certified in Cybersecurity (CC)
+- **Monitoring:** Splunk Core Certified User
+
+## Education
+
+**Strayer University**
+
+- M.S., Information Systems
+- B.S., Information Technology
+- B.S., Information Systems
+
+## Connect
+
+[LinkedIn](https://www.linkedin.com/in/robert-peterson-90364734b/)
